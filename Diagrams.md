@@ -3,3 +3,6 @@
 
 ## ER Diagram of gym management System
 ![](https://github.com/ThakshilaDulanjali/Group5/blob/main/ER%20Diagram.png)
+
+## Sequence Diagram of gym management System
+![](https://github.com/ThakshilaDulanjali/Group5/blob/main/Sequance%20Diagram.jpg)
