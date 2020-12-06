@@ -6,3 +6,6 @@
 
 ## Sequence Diagram of gym management System
 ![](https://github.com/ThakshilaDulanjali/Group5/blob/main/Sequance%20Diagram.jpg)
+
+## WBS Diagram of gym management System
+![](https://github.com/ThakshilaDulanjali/Group5/blob/main/WBS%20Diagram.png)
